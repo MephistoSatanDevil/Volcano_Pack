@@ -37,6 +37,10 @@ LANGUAGE ~English~
          ~English~
          ~volcano/lang/English/setup.tra~
 
+LANGUAGE ~Simplified Chinese~
+         ~schinese~
+         ~volcano/lang/schinese/setup.tra~
+
 LANGUAGE ~Deutsch (Uebersetzung von Rumpelstilz)~
          ~German~
          ~volcano/lang/German/setup.tra~
